@@ -16,7 +16,7 @@
     <caffeine.version>3.2.0</caffeine.version>
     <rest.version>4.2026.04.24_05.25-cab3c16705f7</rest.version>
     <slf4j-api.version>2.0.13</slf4j-api.version>
-    <jackson-databind.version>2.21.2</jackson-databind.version>
+    <jackson-databind.version>2.22.0</jackson-databind.version>
     <commons-io.version>2.18.0</commons-io.version>
     <junit-jupiter.version>6.0.1</junit-jupiter.version>
     <mockito-core.version>5.23.0</mockito-core.version>
